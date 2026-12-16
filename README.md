@@ -9,8 +9,8 @@ The module works through OpenCart events and does not modify core files.
 *   **Create Templates**: Attribute templates with predefined values for each language.
 *   **Import from Products**: Build a template from the attributes of existing products.
 *   **Quick Application**: Pick a template on the product form's attribute tab and click `+`. Attributes already on the product are skipped.
-*   **Attribute Value Suggestions**: Under each value field a drop-down lists values already used for that attribute in other products (up to 1000 values per language, each up to 255 characters).
-*   **Import and Export Templates**: Move templates between stores as a JSON file.
+*   **Attribute Value Suggestions**: Under each value field a search box filters the values already used for that attribute in other products. Values are sorted by usage count, which is shown next to each value. Suggestions can be switched off, and the number of values (default 1000) and maximum value length (default 255) are set in the module settings.
+*   **Import and Export Templates**: Move templates between stores as a JSON file. Attributes are matched by name and languages by code, so IDs may differ between stores; values whose attribute or language is missing are skipped and reported.
 *   **Multilingualism**: Values are stored per language. Interface languages: Russian, English, Ukrainian.
 *   **Data Validation**: Unique names, required fields, duplicate attributes.
 
@@ -46,8 +46,8 @@ Installing the module creates the tables `attribute_template` and `attribute_tem
 *   **Создание шаблонов**: шаблоны атрибутов с заранее заданными значениями для каждого языка.
 *   **Импорт из товаров**: шаблон из атрибутов существующих товаров.
 *   **Быстрое применение**: выберите шаблон на вкладке атрибутов формы товара и нажмите `+`. Атрибуты, которые уже есть у товара, пропускаются.
-*   **Подсказки значений атрибутов**: под каждым полем значения выпадающий список значений, уже использованных для этого атрибута в других товарах (до 1000 значений на язык длиной до 255 символов).
-*   **Импорт и экспорт шаблонов**: перенос шаблонов между магазинами в JSON-файле.
+*   **Подсказки значений атрибутов**: под каждым полем значения поле поиска по значениям, уже использованным для этого атрибута в других товарах. Значения отсортированы по частоте использования, рядом показано количество. Подсказки можно отключить, количество значений (по умолчанию 1000) и максимальная длина (по умолчанию 255) задаются в настройках модуля.
+*   **Импорт и экспорт шаблонов**: перенос шаблонов между магазинами в JSON-файле. Атрибуты сопоставляются по названию, языки по коду, поэтому ID в магазинах могут различаться; значения, для которых нет атрибута или языка, пропускаются и учитываются в отчёте.
 *   **Многоязычность**: значения хранятся по языкам. Языки интерфейса: русский, английский, украинский.
 *   **Проверка данных**: уникальные названия, обязательные поля, дубли атрибутов.
 
@@ -83,8 +83,8 @@ Installing the module creates the tables `attribute_template` and `attribute_tem
 *   **Створення шаблонів**: шаблони атрибутів із заздалегідь заданими значеннями для кожної мови.
 *   **Імпорт з товарів**: шаблон з атрибутів наявних товарів.
 *   **Швидке застосування**: оберіть шаблон на вкладці атрибутів форми товару й натисніть `+`. Атрибути, які вже є в товару, пропускаються.
-*   **Підказки значень атрибутів**: під кожним полем значення випадний список значень, що вже використовувалися для цього атрибута в інших товарах (до 1000 значень на мову завдовжки до 255 символів).
-*   **Імпорт та експорт шаблонів**: перенесення шаблонів між магазинами у JSON-файлі.
+*   **Підказки значень атрибутів**: під кожним полем значення поле пошуку за значеннями, що вже використовувалися для цього атрибута в інших товарах. Значення відсортовані за частотою використання, поруч показано кількість. Підказки можна вимкнути, кількість значень (за замовчуванням 1000) і максимальна довжина (за замовчуванням 255) задаються в налаштуваннях модуля.
+*   **Імпорт та експорт шаблонів**: перенесення шаблонів між магазинами у JSON-файлі. Атрибути зіставляються за назвою, мови за кодом, тому ID у магазинах можуть відрізнятися; значення, для яких немає атрибута чи мови, пропускаються й враховуються у звіті.
 *   **Багатомовність**: значення зберігаються за мовами. Мови інтерфейсу: російська, англійська, українська.
 *   **Перевірка даних**: унікальні назви, обов'язкові поля, дублі атрибутів.
 
